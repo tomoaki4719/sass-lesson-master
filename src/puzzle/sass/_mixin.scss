@@ -1,0 +1,35 @@
+@use 'variable' as var;
+
+@mixin flex-variants($class){
+  @each $name in zip(var.$flexOptions) {
+    .#{$class}-#{$name} {
+      display: flex;
+      justify-content: $name;
+      align-items: center;
+    }
+  }
+}
+
+@include flex-variants(justify);
+
+@mixin flex-direction-variants($class){
+  @each $name in zip(var.$flexDirectionOptions) {
+    .#{$class}-#{$name} {
+      flex-direction: $name;
+    }
+  }
+}
+
+@include flex-direction-variants(direction);
+
+@mixin color-variants($class) {
+  @each $name, $color in zip(var.$classNames, var.$buttonColor) {
+    .#{$class}-#{$name} {
+      background-color: $color;
+      color: var.$white;
+      list-style: none;
+    }
+  }
+}
+
+@include color-variants(li);
