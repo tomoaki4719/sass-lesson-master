@@ -3,25 +3,28 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../puzzle/sass/style.css">
   <title>Sass puzzle</title>
 </head>
 <body>
   <script type="module" src="./js/index.js"></script>
   <header>
-    <ul>
-      <li></li>
-      <li></li>
-      <li></li>
+    <ul class="justify-center direction-row">
+      <li class="li-purple"></li>
+      <li class="li-orange"></li>
+      <li class="li-blue"></li>
     </ul>
   </header>
-  <div class="sidebar"></div>
-  <main>
-    <ul>
-      <li>purple</li>
-      <li>orange</li>
-      <li>blue</li>
-    </ul>
-  </main>
+  <div class="justify-flex-start direction-row">
+    <div class="sidebar"></div>
+    <main>
+      <ul>
+        <li class="li-purple">purple</li>
+        <li class="li-orange">orange</li>
+        <li class="li-blue">blue</li>
+      </ul>
+    </main>
+  </div>
   <footer></footer>
 </body>
 </html>
