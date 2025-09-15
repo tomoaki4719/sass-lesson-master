@@ -1,0 +1,57 @@
+@use 'variable' as var;
+
+header {
+  width: 400px;
+  height: 100px;
+  background-color: var.$navy;
+
+  & > ul {
+    width: 160px;
+    background-color: var.$white;
+    padding: 0;
+    margin: 20px 20px 0 auto;
+  }
+
+  & > ul > li:last-child {
+    margin: 10px 10px 10px;
+  }
+
+  & > ul > li {
+    margin: 10px 0 10px 10px;
+    width: 40px;
+    height: 40px;
+    list-style: none;
+  }
+}
+
+.sidebar {
+  width: 150px;
+  height: 250px;
+  background-color: var.$green;
+}
+
+main {
+  width: 250px;
+  height: 250px;
+  background-color: var.$red;
+
+  & > ul {
+    width: 150px;
+    background-color: var.$white;
+    padding: 0;
+    margin: 40px 0 0 40px;
+  }
+
+  & > ul > li {
+    margin: 5px;
+    width: 140px;
+    height: 40px;
+    list-style: none;
+  }
+}
+
+footer {
+  width: 400px;
+  height: 100px;
+  background-color: var.$brown;
+}
